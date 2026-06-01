@@ -1,0 +1,27 @@
+# Build artifacts
+build/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+
+# Ninja generated files
+.ninja_deps
+.ninja_log
+build.ninja
+
+# Binaries and debug artifacts
+*.elf
+*.bin
+*.map
+*.o
+*.obj
+*.a
+*.d
+
+# Editor/OS files
+.DS_Store
+Thumbs.db
+.vscode/
